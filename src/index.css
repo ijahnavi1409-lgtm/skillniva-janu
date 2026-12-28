@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #001126;
+  --color-navy-900: #001834;
+  --color-navy-800: #042142;
+  --color-navy-700: #072c54;
+  --color-lagoon-800: #0b465a;
+  --color-lagoon-600: #277887;
+  --color-aqua-500: #4de0e2;
+  --color-aqua-300: #8bfbf8;
+  --color-ice-100: #eaf8f9;
+  --color-ice-300: #b2d3df;
+  --color-ice-400: #83b8ca;
+
+  --font-wordmark: "Cormorant Garamond", Georgia, serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #001834;
+    color: #eaf8f9;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #001834;
+    color: #eaf8f9;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid #8bfbf8;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft edge vignette so the uploaded SKILLNIVA JPEG blends invisibly into #001834 */
+.logo-blend-mask {
+  mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 92% 88% at 50% 50%, #000 72%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

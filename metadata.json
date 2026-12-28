@@ -1,0 +1,8 @@
+{
+  "name": "Remix SKILLNIVA",
+  "description": "From Learning to Innovation. 100% online technical academy offering six hands-on courses in Generative AI, C \u0026 C++, Java, Python, SQL \u0026 Database Management, and Cybersecurity Using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
